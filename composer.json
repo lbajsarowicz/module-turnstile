@@ -1,0 +1,21 @@
+{
+    "name": "lbajsarowicz/module-turnstile",
+    "description": "Cloudflare Turnstile as a captcha type in the Magento / Mage-OS reCAPTCHA stack",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*",
+        "magento/module-config": "*",
+        "magento/module-cron": "*",
+        "magento/module-store": "*",
+        "magento/module-re-captcha-admin-ui": "^1.1",
+        "magento/module-re-captcha-frontend-ui": "^1.1",
+        "magento/module-re-captcha-ui": "^1.1",
+        "magento/module-re-captcha-validation-api": "^1.1"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {"MageOS\\Turnstile\\": ""}
+    }
+}
